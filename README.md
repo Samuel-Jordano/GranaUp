@@ -35,7 +35,7 @@ Esta seção apresenta os principais diagramas UML que descrevem a arquitetura e
 
 Este diagrama ilustra as principais interações entre o `Usuário` e o sistema, mostrando as funcionalidades de alto nível.
 
-`[Insira a imagem do seu Diagrama de Casos de Uso aqui]`
+`[Diagrama de Casos de Uso aqui]`
 
 **Principais Casos de Uso:**
 * `Gerenciar Contas`
@@ -47,7 +47,7 @@ Este diagrama ilustra as principais interações entre o `Usuário` e o sistema,
 
 O Diagrama de Classes representa a estrutura lógica e estática do sistema, mostrando as principais entidades, seus atributos, métodos e relacionamentos.
 
-`[Insira a imagem do seu Diagrama de Classes aqui]`
+`[Diagrama de Classes aqui]`
 
 **Classes Principais:**
 * `Usuario`
@@ -61,25 +61,15 @@ O Diagrama de Classes representa a estrutura lógica e estática do sistema, mos
 
 Este diagrama detalha o fluxo passo a passo do processo mais comum do sistema: o registro de uma nova despesa.
 
-`[Insira a imagem do seu Diagrama de Atividades aqui]`
+`[Diagrama de Atividades aqui]`
 
 ## 🛠️ Tecnologias (Planejamento)
 
 Embora a implementação não seja o foco deste trabalho, o sistema foi pensado para ser construído com uma stack de tecnologia moderna:
 
-* **Frontend:** `[Ex: React ou Vue.js]`
-* **Backend:** `[Ex: Node.js (com Express) ou Python (com Django/FastAPI)]`
-* **Banco de Dados:** `[Ex: PostgreSQL ou MongoDB]`
-
-## 🚀 Como Contribuir
-
-Este é um projeto acadêmico. No entanto, se você quiser sugerir melhorias na modelagem, sinta-se à vontade para abrir uma **Issue**!
-
-1.  Faça um **Fork** deste repositório.
-2.  Crie uma **Branch** para sua modificação (`git checkout -b feature/sua-feature`).
-3.  Faça o **Commit** (`git commit -m 'Adiciona nova feature'`).
-4.  Envie com **Push** para a sua Branch (`git push origin feature/sua-feature`).
-5.  Abra um **Pull Request**.
+* **Frontend:** 
+* **Backend:** 
+* **Banco de Dados:** 
 
 ---
 *Projeto desenvolvido para a disciplina de Projeto e Modelagem de Sistemas de Software.*
